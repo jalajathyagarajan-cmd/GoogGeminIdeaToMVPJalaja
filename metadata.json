@@ -1,0 +1,6 @@
+{
+  "name": "LabBridge Agent",
+  "description": "Interactive STEM lab diagnostic co-pilot with a Series vs. Parallel Circuit Bench, localized Socratic Tutor, and Teacher Action Card.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
